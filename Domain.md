@@ -1,13 +1,16 @@
 필수 도메인 종류
 
 * Shelf(책장)
-  - tagYear(년도)
+  - id(책장id)
+  - tagYear(년도) / int
   - countDiary(다이어리 개수)
   - List<Diary>(다이어리 목록)
   - createdDt(생성 일자)
   - modifiedDt(수정 일자)
 
 * Diary(다이어리)
+  - id(다이어리 아이디)
+  - shelfId(책장 id)
   - title(제목)
   - tagYear(작성 연도)
   - tagMonth(작성 월)
@@ -17,6 +20,8 @@
   - modifiedDt(수정 일자) 
 
 * Piece(페이지)
+  - id(페이지 id)
+  - diaryId(다이어리 id)
   - tagDate(작성년월일)
   - title(제목)
   - content(text 내용)
