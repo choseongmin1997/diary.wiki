@@ -1,0 +1,28 @@
+필수 도메인 종류
+
+* Shelf(책장)
+  - tagYear(년도)
+  - countDiary(다이어리 개수)
+  - List<Diary>(다이어리 목록)
+  - createdDt(생성 일자)
+  - modifiedDt(수정 일자)
+
+* Diary(다이어리)
+  - title(제목)
+  - tagYear(작성 연도)
+  - tagMonth(작성 월)
+  - List<Piece>(페이지 목록)
+  - depth(페이지 개수)
+  - createdDt(생성 일자)
+  - modifiedDt(수정 일자) 
+
+* Piece(페이지)
+  - tagDate(작성년월일)
+  - title(제목)
+  - content(text 내용)
+  - imageUrl(추가 사진 주소)
+  - musicUrl(추가 음악 주소)
+  - placeUrl(추가 장소 주소) 
+  - state(상태)
+  - createdDt(생성 일자)
+  - modifiedDt(수정 일자) 
