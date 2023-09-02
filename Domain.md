@@ -4,7 +4,6 @@
   - id(책장id)
   - tagYear(년도) / int
   - countDiary(다이어리 개수)
-  - List<Diary>(다이어리 목록)
   - createdDt(생성 일자)
   - modifiedDt(수정 일자)
 
