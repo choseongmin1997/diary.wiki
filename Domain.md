@@ -3,7 +3,6 @@
 * Shelf(책장)
   - id(책장id)
   - tagYear(년도) / int
-  - countDiary(다이어리 개수)
   - createdDt(생성 일자)
   - modifiedDt(수정 일자)
 
